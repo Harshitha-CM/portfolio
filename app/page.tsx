@@ -1,6 +1,7 @@
 import Chat from "@/components/Chat";
 import Pipeline from "@/components/Pipeline";
 import Metrics from "@/components/Metrics";
+import Playground from "@/components/Playground";
 import { profile } from "@/data/profile";
 
 export default function Home() {
@@ -23,6 +24,8 @@ export default function Home() {
       <Pipeline />
       <Metrics />
       <Chat />
+
+      <Playground />
 
       <section className="space-y-4">
         <h2 className="text-2xl font-semibold">About</h2>

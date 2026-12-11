@@ -1,6 +1,7 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { MODEL, SYSTEM_PROMPT } from "@/lib/agent";
 import { tools, getGithubRepos } from "@/lib/tools";
+import { checkRateLimit } from "@/lib/ratelimit";
 
 const client = new Anthropic(); // reads ANTHROPIC_API_KEY
 
@@ -12,6 +13,9 @@ export async function POST(req: Request) {
   if (!process.env.ANTHROPIC_API_KEY) {
     return new Response("Server is missing ANTHROPIC_API_KEY.", { status: 500 });
   }
+  const ip = req.headers.get("x-forwarded-for")?.split(",")[0].trim() ?? "unknown";
+  const limit = checkRateLimit(ip);
+  if (!limit.ok) return new Response(limit.reason, { status: 429 });
   const { messages } = (await req.json()) as { messages: Msg[] };
   const history = (messages ?? [])
     .slice(-12)
