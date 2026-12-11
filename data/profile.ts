@@ -31,7 +31,7 @@ export const profile = {
       summary:
         "This site: a portfolio with an AI agent that answers questions about me, grounded in one profile file, with streaming responses and guardrails against making things up.",
       tech: ["Next.js", "Claude API", "Tailwind", "Streaming"],
-      link: "",
+      link: "https://github.com/Harshitha-CM/portfolio",
     },
     {
       name: "Distributed Data Ingestion and Processing Engine",
@@ -45,7 +45,7 @@ export const profile = {
       summary:
         "LLM-powered app that analyzes candidate profiles against job requirements, using RAG with embeddings and FAISS semantic retrieval, plus Logistic Regression and XGBoost for relevance ranking.",
       tech: ["Python", "LangChain", "OpenAI API", "FAISS", "XGBoost", "Streamlit"],
-      link: "",
+      link: "https://github.com/Harshitha-CM/resume-job-matcher",
     },
     {
       name: "Cloud-Based Sentiment Analysis on Historical Texts",

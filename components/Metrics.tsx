@@ -10,7 +10,7 @@ const metrics = [
 ];
 
 function Counter({ value, suffix, decimals = 0 }: { value: number; suffix: string; decimals?: number }) {
-  const [n, setN] = useState(0);
+  const [n, setN] = useState(value); // server HTML carries the true value; the count-up replays on scroll
   const ref = useRef<HTMLSpanElement>(null);
   useEffect(() => {
     const el = ref.current!;
