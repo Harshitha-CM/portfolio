@@ -34,6 +34,13 @@ export const profile = {
       link: "https://github.com/Harshitha-CM/portfolio",
     },
     {
+      name: "QueryPilot: Self-Correcting Data Analyst Agent",
+      summary:
+        "Text-to-SQL agent that writes queries, runs them in a read-only DuckDB sandbox (AST guard, locked config, row cap, timeout), reads its own errors and retries. Includes a 50-question execution-accuracy benchmark with a one-shot baseline.",
+      tech: ["Python", "Claude API", "DuckDB", "sqlglot", "Streamlit"],
+      link: "https://github.com/Harshitha-CM/querypilot",
+    },
+    {
       name: "Distributed Data Ingestion and Processing Engine",
       summary:
         "Event-processing engine in Go (goroutines, channels, worker pools) ingesting from REST APIs and Kafka, with batching, schema validation, automated retries and dead-letter processing, persisted to PostgreSQL.",
